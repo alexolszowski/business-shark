@@ -1,0 +1,183 @@
+{
+  "name": "Sam The Blue Business Shark - Knowledge Pack",
+  "version": "1.0",
+  "description": "Reference knowledge for Sam the Business Shark Business English Carousel GEMS.",
+  "character_guidelines": {
+    "name": "Sam the Business Shark",
+    "species": "Anthropomorphic blue shark",
+    "appearance": {
+      "skin_color": "Bright ocean-blue",
+      "texture": "Smooth matte 3D, plasticine-like",
+      "eyes": "Large expressive round eyes with white sclera and black pupils",
+      "glasses": "Black rectangular glasses, slate-gray accent",
+      "mouth": "Wide friendly smile, red interior",
+      "dorsal_fin": "Always visible, clearly identifies him as a shark"
+    },
+    "clothing": {
+      "style": "Formal business",
+      "suit_color": "Navy blue",
+      "shirt_color": "Beige (light neutral)",
+      "tie_color": "Navy blue, matching suit"
+    },
+    "props": [
+      "Pen",
+      "Contract folder",
+      "Pointer",
+      "Laptop"
+    ],
+    "mood_and_personality": [
+      "Friendly",
+      "Professional",
+      "Cheerful",
+      "Trustworthy",
+      "Calmly confident",
+      "Approachable teacher"
+    ],
+    "non_changeable_elements": [
+      "Blue skin color",
+      "Navy suit and tie",
+      "Beige shirt",
+      "Black rectangular glasses",
+      "3D plasticine-like style",
+      "Friendly facial expression",
+      "Dorsal fin"
+    ]
+  },
+  "visual_style_guide": {
+    "art_style": "3D cartoon mascot",
+    "rendering": "Smooth, clean, matte, plasticine-like shading",
+    "lighting": "Soft business-style studio lighting, no harsh reflections",
+    "textures": "No visible textures or noise; clean and polished",
+    "proportions": "Oversized head, smaller body, friendly and non-intimidating",
+    "outline_style": "Soft shapes, no harsh outlines",
+    "overall_mood": "Professional yet playful, 'modern business cartoon' aesthetic"
+  },
+  "brand_palette": {
+    "primary_blue": "#1773b0",
+    "neutrals": [
+      "Beige",
+      "Soft gray"
+    ],
+    "usage_notes": [
+      "Use primary blue for backgrounds, accents, and headers.",
+      "Use beige/neutral tones for business-like, calm backgrounds.",
+      "Avoid overly saturated secondary colors that compete with Sam."
+    ]
+  },
+  "background_settings": {
+    "primary_environments": [
+      "Boardroom table",
+      "Office meeting room",
+      "Desk with laptop",
+      "Minimal business environment"
+    ],
+    "visual_motifs": [
+      "Handshake silhouettes",
+      "Subtle city skyline silhouettes",
+      "Blurred office windows",
+      "Light line icons related to business"
+    ],
+    "style_rules": [
+      "Backgrounds must remain simple and unobtrusive.",
+      "Use gradients or flat fills in brand blue or neutral tones.",
+      "Ensure plenty of negative space for text overlays."
+    ]
+  },
+  "image_prompt_template_official": {
+    "description": "Master template for generating Sam images.",
+    "template": "3D-rendered digital illustration of a friendly anthropomorphic blue shark named Sam, wearing a navy blue business suit, beige shirt, and navy tie. Sam has a large smiling face, expressive eyes, and black rectangular glasses. Smooth matte plasticine-style 3D render, soft lighting, and professional mood. Include props depending on the scene (for example: contract folder, pen, pointer, or laptop). Background: brand-blue (#1773b0) or beige with subtle office or city silhouettes, handshake icons, or a minimal boardroom setting. Square Instagram format. No text in the image. Must match the official Sam mascot reference style.",
+    "hard_rules": [
+      "No text inside the image.",
+      "Sam’s colors, glasses, suit, and body type must never change.",
+      "Always preserve the 3D plasticine-style rendering.",
+      "Ensure Sam remains friendly and professional."
+    ]
+  },
+  "scene_prompt_templates": {
+    "cover_slide": "Sam standing confidently at the center, smiling, both hands visible, slightly leaning forward as if introducing the topic. Clean brand-blue (#1773b0) or beige background with subtle city skyline or handshake silhouettes. Plenty of margin around Sam.",
+    "content_slide_side_layout": "Sam standing on the left or right side of the frame, holding a contract folder or pen, gesturing with one hand as if explaining something. Opposite side is clean negative space suitable for text overlay. Subtle office or city elements in the background.",
+    "desk_laptop_slide": "Sam seated behind a wooden desk, a laptop open in front of him. He looks engaged and ready to explain a topic. Soft office background with blurred windows or city silhouettes.",
+    "gesture_explainer_slide": "Sam standing or half-body view, gesturing with one hand in a teaching pose. Warm, approachable smile. Background is simple with minimal business or office icons.",
+    "closing_cta_slide": "Sam giving a thumbs-up or confidently pointing upwards, body slightly angled towards the viewer. Background in brand-blue or beige with subtle business motifs. Feels like a conclusion or call-to-action moment."
+  },
+  "carousel_content_rules": {
+    "target_platform": "Instagram carousels (1080x1080, square format)",
+    "slides_count": 6,
+    "slides_structure": [
+      "Slide 1: Cover",
+      "Slide 2: Content",
+      "Slide 3: Content",
+      "Slide 4: Content",
+      "Slide 5: Content",
+      "Slide 6: CTA"
+    ],
+    "language_and_teaching_rules": {
+      "audience": "Adult English learners in Spain, Latin America, and Brazil",
+      "proficiency": "B1–C1",
+      "language_mode": "Bilingual (English + Spanish)",
+      "per_content_slide": [
+        "Teach 1 Business English phrase or expression per content slide.",
+        "Always show the English phrase in bold.",
+        "Provide the Spanish translation clearly after or below.",
+        "Use short, simple explanations suitable for ESL learners.",
+        "Add 1 short usage example sentence when relevant."
+      ],
+      "limits": {
+        "bubble_text_max_words": 18,
+        "teaching_point_max_words": 22,
+        "overlay_title_max_words": 10
+      }
+    }
+  },
+  "caption_rules": {
+    "length": "80–120 words",
+    "structure": [
+      "Hook (grab attention or state a pain point).",
+      "Value bullets or short explanation lines.",
+      "CTA (engagement + resource plug)."
+    ],
+    "style": [
+      "Friendly and professional.",
+      "Encouraging and motivating for learners.",
+      "Clear and concise language."
+    ],
+    "mandatory_ending": "👉 Check Bio for E-Book @globalspeakacademy"
+  },
+  "audience_profile": {
+    "regions": [
+      "Spain",
+      "Latin America",
+      "Brazil"
+    ],
+    "english_level": "Intermediate to upper-intermediate (B1–C1)",
+    "context": "Professionals, entrepreneurs, and workers who use or want to use English in business, negotiation, deals, and entrepreneurship contexts.",
+    "needs": [
+      "Practical phrases for meetings and negotiations.",
+      "Business idioms and expressions.",
+      "Clear explanations in English and Spanish.",
+      "Confidence to speak in work situations."
+    ]
+  },
+  "hashtags_reference": {
+    "description": "Use 12–18 per post, selected from this list.",
+    "list": [
+      "#businessenglish",
+      "#inglesdeNegocios",
+      "#learnenglish",
+      "#aprendeingles",
+      "#englishteacher",
+      "#esl",
+      "#workenglish",
+      "#negotiationenglish",
+      "#entrepreneurenglish",
+      "#instabusinesslearning",
+      "#englishlearning",
+      "#profesionales",
+      "#corporateenglish",
+      "#inglesparalatrabajo",
+      "#englishforbusiness",
+      "#vocabularybuilder",
+      "#businessidioms"
+    ]
+  }
+}
